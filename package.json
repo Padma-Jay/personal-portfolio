@@ -1,0 +1,32 @@
+{
+  "name": "padmavathy-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Padmavathy Jayapal - AI/ML Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build process needed'",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "ai-ml-engineer",
+    "responsive-design",
+    "neural-network-animation"
+  ],
+  "author": "Padmavathy Jayapal <padmavathy.jay333@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/padmavathy-jayapal/personal-website"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

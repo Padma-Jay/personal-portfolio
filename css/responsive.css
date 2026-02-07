@@ -1,0 +1,616 @@
+/* Responsive Design */
+
+/* Large Desktop */
+@media (min-width: 1400px) {
+    .hero h1 {
+        font-size: 5rem;
+    }
+    
+    .section-title {
+        font-size: 3.5rem;
+    }
+    
+    section {
+        padding: 120px 50px;
+    }
+}
+
+/* Standard Desktop */
+@media (max-width: 1024px) {
+    .nav-container {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+    
+    section {
+        max-width: 100%;
+        padding: 80px 40px;
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
+}
+
+/* Medium Screens - Contact Section */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .contact-container {
+        gap: 35px;
+    }
+    
+    .contact-links {
+        padding: 25px 20px;
+    }
+    
+    .message-container {
+        padding: 25px 20px;
+    }
+    
+    .form-row {
+        gap: 15px;
+    }
+}
+
+/* Mobile and Tablet Contact Layout */
+@media (max-width: 992px) {
+    /* Contact Section */
+    .contact-container {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        gap: 25px;
+        padding: 0 15px;
+    }
+    
+    .contact-info {
+        order: 1 !important;
+        width: 100% !important;
+    }
+    
+    .contact-form {
+        order: 2 !important;
+        width: 100% !important;
+        padding-left: 0 !important;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    /* Navigation */
+    nav {
+        padding: 15px 20px;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    
+    .logo {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+    
+    .logo::after {
+        width: 30px;
+        right: -15px;
+    }
+    
+    /* Hero Section */
+    .greeting {
+        font-size: 2rem;
+    }
+    
+    .intro-line {
+        font-size: 2.5rem;
+        gap: 10px;
+    }
+    
+    .hero .subtitle {
+        font-size: 1.4rem;
+    }
+    
+    .hero .description {
+        font-size: 1rem;
+    }
+    
+    .cta-button {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+    
+    /* Sections */
+    section {
+        padding: 60px 20px;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    /* About Section */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .stat-card {
+        padding: 20px;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    /* Skills Section */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .skill-category {
+        padding: 30px;
+    }
+    
+    /* Experience Section */
+    .experience-timeline {
+        padding-left: 30px;
+    }
+    
+    .experience-item {
+        padding: 30px;
+    }
+    
+    .experience-item::before {
+        left: -24px;
+    }
+    
+    /* Projects Section */
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .project-card {
+        padding: 30px;
+    }
+    
+    /* Contact Section */
+    .contact-links {
+        flex-direction: column;
+        gap: 18px;
+    }
+    
+    .contact-link {
+        justify-content: flex-start;
+        align-items: center;
+        min-height: 50px;
+        padding: 12px 0;
+    }
+    
+    .contact-link span {
+        line-height: 1.5;
+        display: flex;
+        align-items: center;
+        flex: 1;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: rgba(0, 245, 255, 0.1);
+        border: 1px solid rgba(0, 245, 255, 0.2);
+        transition: all 0.3s ease;
+    }
+    
+    .contact-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    /* Hero Section */
+    .hero {
+        padding: 0 15px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .intro-line {
+        font-size: 1.8rem;
+        gap: 8px;
+        line-height: 1.2;
+    }
+    
+    .hero .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .hero .description {
+        font-size: 0.9rem;
+    }
+    
+    /* Sections */
+    section {
+        padding: 40px 15px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    /* About Section */
+    .about-text {
+        font-size: 1rem;
+    }
+    
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    /* Skills Section */
+    .skill-category {
+        padding: 20px;
+    }
+    
+    .skill-tags {
+        gap: 8px;
+    }
+    
+    .skill-tag {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+    
+    /* Experience Section */
+    .experience-timeline {
+        padding-left: 20px;
+    }
+    
+    .experience-item {
+        padding: 20px;
+    }
+    
+    .experience-title {
+        font-size: 1.2rem;
+    }
+    
+    .experience-company {
+        font-size: 1rem;
+    }
+    
+    /* Projects Section */
+    .project-card {
+        padding: 20px;
+    }
+    
+    .project-title {
+        font-size: 1.2rem;
+    }
+    
+    .tech-tag {
+        padding: 3px 8px;
+        font-size: 0.7rem;
+    }
+    
+    /* Contact Section */
+    .contact-container {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        gap: 25px;
+        padding: 0 15px;
+    }
+    
+    .contact-info {
+        order: 1 !important;
+        width: 100% !important;
+    }
+    
+    .contact-form {
+        order: 2 !important;
+        width: 100% !important;
+        padding-left: 0 !important;
+    }
+    
+    .contact-links {
+        gap: 15px;
+        padding: 20px 15px;
+        margin-top: 25px;
+    }
+    
+    .contact-link {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        font-size: 0.95rem;
+        padding: 10px 0;
+        min-height: 44px; /* Ensure consistent touch target */
+    }
+    
+    .contact-link span {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .contact-icon {
+        width: 38px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: rgba(0, 245, 255, 0.1);
+        border: 1px solid rgba(0, 245, 255, 0.2);
+        transition: all 0.3s ease;
+    }
+    
+    .contact-icon svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .message-container {
+        padding: 20px 15px;
+    }
+    
+    .form-title {
+        font-size: 1.3rem;
+        margin-bottom: 18px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .contact-form-element {
+        gap: 12px;
+    }
+    
+    .form-field input,
+    .form-field textarea {
+        padding: 10px 12px 10px 40px;
+        font-size: 0.9rem;
+    }
+    
+    .input-icon {
+        left: 10px;
+        width: 14px;
+        height: 14px;
+    }
+    
+    .message-icon {
+        top: 15px;
+    }
+    
+    .submit-btn {
+        padding: 10px 18px;
+        font-size: 0.8rem;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 30px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 320px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .intro-line {
+        font-size: 1.5rem;
+        gap: 6px;
+        line-height: 1.1;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .skill-category {
+        padding: 15px;
+    }
+    
+    .experience-item {
+        padding: 15px;
+    }
+    
+    .project-card {
+        padding: 15px;
+    }
+    
+    .contact-links {
+        gap: 12px;
+        padding: 15px 10px;
+        margin-top: 20px;
+    }
+    
+    .contact-link {
+        min-height: 42px;
+        padding: 8px 0;
+        gap: 12px;
+    }
+    
+    .contact-link span {
+        font-size: 0.85rem;
+        line-height: 1.4;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .contact-icon {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .contact-icon svg {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+/* Galaxy S8+ and similar devices */
+@media (max-width: 360px) and (min-width: 321px) {
+    .intro-line {
+        font-size: 1.6rem;
+        gap: 7px;
+        line-height: 1.15;
+    }
+    
+    .contact-links {
+        gap: 14px;
+        padding: 18px 12px;
+        margin-top: 22px;
+    }
+    
+    .contact-link {
+        min-height: 44px;
+        padding: 10px 0;
+        gap: 14px;
+    }
+    
+    .contact-link span {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .contact-icon {
+        width: 38px;
+        height: 38px;
+    }
+    
+    .contact-icon svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 80px 20px 40px;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+    
+    .hero .subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+    
+    .hero .description {
+        font-size: 0.9rem;
+        margin-bottom: 25px;
+    }
+    
+    .form-title {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .neural-bg {
+        opacity: 0.15;
+    }
+    
+    .section-title::after {
+        height: 4px;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    /* Already optimized for dark theme */
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .particle {
+        animation: none;
+    }
+    
+    .neural-bg {
+        display: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .neural-bg,
+    .particles,
+    nav,
+    footer {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .hero,
+    section {
+        page-break-inside: avoid;
+    }
+    
+    .cta-button {
+        display: none;
+    }
+    
+    .section-title {
+        color: black;
+    }
+}

@@ -1,0 +1,201 @@
+/* Animation Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px rgba(77, 208, 225, 0.3);
+    }
+    to {
+        text-shadow: 0 0 15px rgba(186, 104, 200, 0.4);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(-20px) rotate(180deg);
+        opacity: 0.8;
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Hero Animations */
+.hero-content {
+    animation: fadeInUp 1s ease-out;
+}
+
+.greeting {
+    animation: fadeInUp 1s ease-out;
+}
+
+.intro-line {
+    animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+.name-highlight {
+    animation: glow 2s ease-in-out infinite alternate 1s;
+}
+
+.hero .subtitle {
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.hero .description {
+    animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.cta-button {
+    animation: fadeInUp 1s ease-out 0.9s both;
+}
+
+.cta-button-transparent {
+    animation: fadeInUp 1s ease-out 0.9s both;
+}
+
+/* Particle Animation */
+.particle {
+    animation: float 6s ease-in-out infinite;
+}
+
+.particle:nth-child(2n) {
+    animation-delay: -2s;
+}
+
+.particle:nth-child(3n) {
+    animation-delay: -4s;
+}
+
+/* Loading Animations */
+.loading-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid rgba(0, 245, 255, 0.3);
+    border-top: 4px solid #00f5ff;
+    border-radius: 50%;
+    animation: rotate 1s linear infinite;
+}
+
+/* Hover Effects */
+.hover-lift {
+    transition: transform 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.hover-glow {
+    transition: box-shadow 0.3s ease;
+}
+
+.hover-glow:hover {
+    box-shadow: 0 10px 30px rgba(0, 245, 255, 0.3);
+}
+
+/* Stagger Animation for Lists */
+.stagger-animation {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+.stagger-animation:nth-child(1) { animation-delay: 0.1s; }
+.stagger-animation:nth-child(2) { animation-delay: 0.2s; }
+.stagger-animation:nth-child(3) { animation-delay: 0.3s; }
+.stagger-animation:nth-child(4) { animation-delay: 0.4s; }
+.stagger-animation:nth-child(5) { animation-delay: 0.5s; }
+.stagger-animation:nth-child(6) { animation-delay: 0.6s; }
+
+/* Typing Effect */
+.typing-effect {
+    overflow: hidden;
+    border-right: 2px solid rgba(255, 255, 255, 0.75);
+    white-space: nowrap;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: rgba(255, 255, 255, 0.75); }
+}
+
+/* Smooth Reveal Animation */
+.reveal-animation {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.reveal-animation.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Background Pattern Animation */
+.animated-bg {
+    background-size: 200% 200%;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
